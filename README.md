@@ -4,7 +4,7 @@ A retro arcade snake game in crisp pixel art, all in one self-contained HTML fil
 
 **Play:** open `index.html` in any modern browser and enter the password.
 
-The game is password protected: `index.html` contains only an AES-256-GCM encrypted copy of the game (key derived from the password with PBKDF2-SHA256), which is decrypted in the browser when the right password is entered. Ticking "Emlékezz rám" remembers the password in that browser.
+The game is password protected: `index.html` contains only an AES-256-GCM encrypted copy of the game (key derived from the password with PBKDF2-SHA256), which is decrypted in the browser when the right password is entered. Ticking "Remember me" remembers the password in that browser.
 
 ## Controls
 
