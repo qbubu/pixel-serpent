@@ -13,11 +13,15 @@ The game is password protected: `index.html` contains only an AES-256-GCM encryp
 | Steer | Arrow keys, WASD, or swipe on touch screens |
 | Start / pause / retry | Space, Enter, or tap |
 | Mute | M, or the ♫ button |
+| Map select screen | Q, the crown in the top-right corner, or **[Q] Maps** |
 | New random map | R, or **[R] Randomize objects** |
 
 Up to three turns are buffered, and reverse turns are ignored, so fast double-turns never make you crash into yourself.
 
 ## Features
+
+- A map select screen opens first. CLASSIC and RANDOM are playable now, and the other slots are marked WIP until more maps arrive.
+- Each round switches to fullscreen when it starts. Where the browser doesn't allow that, such as on iPhone, the game fills the whole window instead.
 
 - Original 16x16 pixel-art sprites: a cyan serpent (head with yellow tongue, ribbed body, corners, finned tail), notched brown walls, pillar obstacles and a strawberry.
 - Each strawberry adds one segment and one point, and the speed rises gradually.
