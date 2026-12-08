@@ -20,7 +20,9 @@ Up to three turns are buffered, and reverse turns are ignored, so fast double-tu
 
 ## Features
 
-- A map select screen opens first. CLASSIC and RANDOM are playable now, and the other slots are marked WIP until more maps arrive.
+- A map select screen opens first. CLASSIC, RANDOM and FORTRESS are playable now, and the other slots are marked WIP until more maps arrive.
+- **FORTRESS** is a purple-brick arena with notched corners and a bulge halfway down each side. You collect cherries, the serpent is drawn as glowing line art whose colour slowly shifts between cyan and violet, and pink motes drift through the air.
+- Every start and every resume begins with a 3-2-1 countdown banner. Pausing opens a yellow menu with sound, restart, exit to maps and play buttons.
 - Each round switches to fullscreen when it starts. Where the browser doesn't allow that, such as on iPhone, the game fills the whole window instead.
 
 - Original 16x16 pixel-art sprites: a cyan serpent (head with yellow tongue, ribbed body, corners, finned tail), notched brown walls, pillar obstacles and a strawberry.
