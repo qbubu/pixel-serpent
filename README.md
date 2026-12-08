@@ -26,7 +26,7 @@ Up to three turns are buffered, and reverse turns are ignored, so fast double-tu
 - Each round switches to fullscreen when it starts. Where the browser doesn't allow that, such as on iPhone, the game fills the whole window instead.
 
 - Original 16x16 pixel-art sprites: a cyan serpent (head with yellow tongue, ribbed body, corners, finned tail), notched brown walls, pillar obstacles and a strawberry.
-- Each strawberry adds one segment and one point, and the speed rises gradually.
+- Each strawberry adds one segment and one point. The snake moves at one steady speed.
 - Chiptune sound effects for eating, turning, starting and game over.
 - Your best score and settings are saved in the browser with `localStorage`.
 - **CLASSIC** mode uses a symmetric layout of six 2x2 clusters.
